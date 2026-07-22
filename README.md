@@ -1,11 +1,11 @@
-# brandassets
+# Industry AI Branding Kit
 the place to store all branding assets of Blp Industry.AI  &amp; YodaEdge, Predict AI, Conserve AI, 
 <!--
 Setup: create a repo with the SAME NAME as your GitHub username (e.g. github.com/yourname/yourname),
 make it public, and put this file in as its README.md. GitHub will show it on your profile page automatically.
 -->
 
-<h1 align="center">Hi, I'm [Your Name] 👋</h1>
+<h1 align="center">Hi, I'm Karthick Srinivas 👋</h1>
 <p align="center">Building <strong>YodaEdge</strong> — AI-powered yard management, under <a href="https://industry-ai.com">Industry-AI.com</a></p>
 
 <p align="center">
